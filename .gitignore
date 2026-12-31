@@ -1,0 +1,5 @@
+.DS_Store
+# Slicer projects embed local paths and printer settings
+*.3mf
+*.gcode
+*.bgcode
