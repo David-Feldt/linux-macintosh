@@ -1,4 +1,4 @@
-# Compact Retro Linux Case
+# Linux Macintosh
 
 A 3D-printable all-in-one case for a mini PC and a 7" HDMI display, inspired by
 classic compact Macs. It is a parametric [ForgeCAD](https://forgecad.io) model.
